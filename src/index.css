@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@font-face {
+  font-family: "iranyekan";
+  src: url('../fonts/iranyekanwebregular.woff') format('woff');
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "iranyekan";
+  src: url('../fonts/iranyekanwebbold.woff') format('woff');
+  font-style: normal;
+  font-weight: bold;
+}
+@theme{
+  --font-iranyekan:"iranyekan"
+}
+@layer base{
+  html,body{
+    font-family: var(--font-iranyekan);
+  }
+}
