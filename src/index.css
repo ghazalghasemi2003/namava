@@ -14,10 +14,13 @@
   font-weight: bold;
 }
 @theme{
-  --font-iranyekan:"iranyekan"
+  --font-iranyekan:"iranyekan";
+  --color-blueLight:#6eb8ff;
+  --color-gray:#181818;
 }
 @layer base{
   html,body{
     font-family: var(--font-iranyekan);
+    background-color: var(--color-gray);
   }
 }
