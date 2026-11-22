@@ -23,4 +23,22 @@
     font-family: var(--font-iranyekan);
     background-color: var(--color-gray);
   }
+  .swiper-pagination{
+    @apply bottom-5!
+  }
+  .swiper-pagination .swiper-pagination-bullet{
+    @apply bg-white! w-5! h-0.5! rounded-none!
+  } 
+  .swiper-button-next, .swiper-button-prev{
+    @apply bg-black/50 rounded-full p-3 w-10! h-10!
+  }
+  .swiper-button-next svg, .swiper-button-prev svg{
+    @apply text-white! font-bold!
+  }
+  .swiper-button-next{
+    @apply xl:left-5!
+  }
+  .swiper-button-prev{
+    @apply xl:right-5!
+  }
 }
