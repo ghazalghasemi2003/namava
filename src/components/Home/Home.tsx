@@ -1,4 +1,5 @@
 import Banner from "../Banner/Banner";
+import LiveStreaming from "../LiveStreaming/LiveStreaming";
 import Special from "../Special/Special";
 
 const Home = () => {
@@ -6,6 +7,7 @@ const Home = () => {
         <>
             <Banner/>
             <Special/>
+            <LiveStreaming/>
         </>
      );
 }
