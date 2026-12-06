@@ -1,8 +1,6 @@
 import type { BannerSlidesProps } from "../../types/Banner";
 
 const BannerSlides = ({banner}:BannerSlidesProps) => {
-    console.log("bannerx",banner);
-    
     return (
                 <div className="w-full h-full relative nth-of-type-[2]:**:data-btn:bg-white nth-of-type-[8]:**:data-btn:bg-white nth-[3]:**:data-icon:max-lg:w-20">
                     <div style={{ backgroundImage: `url(${banner.mobileImage})` }} className={`w-full h-full blur-2xl `}>
