@@ -23,22 +23,27 @@
     font-family: var(--font-iranyekan);
     background-color: var(--color-gray);
   }
-  .swiper-pagination{
+}
+@layer components{
+  .banner-swiper .swiper-pagination{
     @apply bottom-5!
   }
-  .swiper-pagination .swiper-pagination-bullet{
+  .banner-swiper .swiper-pagination .swiper-pagination-bullet{
     @apply bg-white! w-5! h-0.5! rounded-none!
-  } 
-  .swiper-button-next, .swiper-button-prev{
+  }
+  .banner-swiper .swiper-button-next,.banner-swiper .swiper-button-prev{
     @apply bg-black/50 rounded-full p-3 w-10! h-10!
   }
-  .swiper-button-next svg, .swiper-button-prev svg{
+  .banner-swiper .swiper-button-next svg,.banner-swiper .swiper-button-prev svg{
     @apply text-white! font-bold!
   }
-  .swiper-button-next{
+  .banner-swiper .swiper-button-next{
     @apply xl:left-5!
   }
-  .swiper-button-prev{
+  .banner-swiper .swiper-button-prev{
     @apply xl:right-5!
+  }
+  .hidden-swiper .swiper-button-next svg,.hidden-swiper .swiper-button-prev svg{
+    @apply opacity-0 text-white font-bold w-5! h-5!
   }
 }
