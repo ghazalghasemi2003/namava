@@ -10,6 +10,7 @@ import LogIn from "../../pages/LogIn";
 import Latest from "../../pages/Latest";
 import Live from "../../pages/Live";
 import Category from "../../pages/Category";
+import Kids from "../../pages/Kids";
 
 const App = () => {
   return (
@@ -22,6 +23,7 @@ const App = () => {
             <Route path="/series" element={<Series/>}/>
             <Route path="/category" element={<Category/>}/>
             <Route path="/latest" element={<Latest/>}/>
+            <Route path="/kids" element={<Kids/>}/>
             <Route path="/live" element={<Live/>}/>
           </Route>
           <Route element={<AuthLayout/>}>
