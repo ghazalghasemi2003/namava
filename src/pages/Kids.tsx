@@ -1,4 +1,5 @@
 import KidsLatestCartoons from "../components/KidsLatestCartoons/KidsLatestCartoons";
+import KidsNamavasDubbed from "../components/KidsNamavasDubbed/KidsNamavasDubbed";
 import KidsPageBanner from "../components/KidsPageBanner/KidsPageBanner";
 
 const Kids = () => {
@@ -6,6 +7,7 @@ const Kids = () => {
         <>
             <KidsPageBanner/>
             <KidsLatestCartoons/>
+            <KidsNamavasDubbed/>
         </>
      );
 }
