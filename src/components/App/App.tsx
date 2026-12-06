@@ -9,6 +9,7 @@ import AuthLayout from "../../layouts/AuthLayout";
 import LogIn from "../../pages/LogIn";
 import Latest from "../../pages/Latest";
 import Live from "../../pages/Live";
+import Category from "../../pages/Category";
 
 const App = () => {
   return (
@@ -19,6 +20,7 @@ const App = () => {
             <Route path="/" element={<Home/>}/>
             <Route path="/movie" element={<Movie/>}/>
             <Route path="/series" element={<Series/>}/>
+            <Route path="/category" element={<Category/>}/>
             <Route path="/latest" element={<Latest/>}/>
             <Route path="/live" element={<Live/>}/>
           </Route>
