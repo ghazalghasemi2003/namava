@@ -40,7 +40,7 @@ const LivePrograms = ({title,program}:props) => {
             return <SwiperSlide className="border  bg-[#222327] rounded-md overflow-hidden">
                 <div className="flex flex-col gap-2 md:gap-4">
                     <img className="w-full h-38 sm:h-40.75 md:h-49.5 lg:h-55" src={elem.image} alt="" />
-                <div className="flex flex-col gap-3 md:gap-4 px-3">
+                <div className="flex flex-col gap-3 md:gap-4 px-3 pb-4">
                     <span className="text-white text-xs lg:text-sm">{elem.title}</span>
                 {elem.isLive
                     ?<span className="text-red-500 text-xs lg:text-sm">درحال پخش</span>
